@@ -1,0 +1,26 @@
+{
+  "n02979186_7492.JPEG": {
+    "target": "cassette player",
+    "predictions": {
+      "cassette player": 0.40879034996032715,
+      "tape player": 0.1345202922821045,
+      "radio": 0.13260814547538757
+    }
+  },
+  "n01440764_32420.JPEG": {
+    "target": "tench",
+    "predictions": {
+      "tench": 0.999104917049408,
+      "barracouta": 0.0006230426370166242,
+      "sturgeon": 8.497952512698248e-05
+    }
+  },
+  "n03000684_400.JPEG": {
+    "target": "chain saw",
+    "predictions": {
+      "chain saw": 0.39940381050109863,
+      "unicycle": 0.060479868203401566,
+      "mountain bike": 0.04890163987874985
+    }
+  }
+}

@@ -26,7 +26,7 @@
 | 10 | Recurrent Neural Networks and Language Models | 13 | [TkFBozjO72Y](https://www.youtube.com/watch?v=TkFBozjO72Y&list=PL4_hYwCyhAvZyW6qS58x4uElZgAkMVUvj) |
 | 11 | Convolutional neural networks | 11 | [6_vFNBwfK28](https://www.youtube.com/watch?v=6_vFNBwfK28&list=PL4_hYwCyhAvZyW6qS58x4uElZgAkMVUvj) |
 
-Занятия 10–13 — введение в нейронные сети. К занятию 13 подготовлена [лекция о word2vec, RNN, LSTM и переводе](../classes/week_13_text_models/lecture_13.ipynb).
+Занятия 10–14 — введение в нейронные сети. К занятию 13 подготовлена [лекция о word2vec, RNN, LSTM и переводе](../classes/week_13_text_models/lecture_13.ipynb).
 К занятию 11 подготовлена [теория сверток, pooling, оптимизации и аугментаций](../classes/week_11_convolutions/lecture_11.ipynb).
 Переход с NumPy на PyTorch и эксперименты на CIFAR-10 разбираются
 в [семинаре 11](../classes/week_11_convolutions/seminar_11.ipynb).
@@ -50,8 +50,7 @@ Dataset и DataLoader, собственный Module и один шаг обуч
 Отдельно рассмотрены train/eval, отключение градиентов, сохранение весов и tqdm.
 В конце кратко сопоставлены PyTorch, TensorFlow и JAX; установка двух последних не требуется.
 
-Занятие 14 про устройство ML-проекта идет без видео: к нему в репозитории
-будет короткий текст, ссылка появится в расписании перед занятием.
+[Обзорная лекция 14 по компьютерному зрению](../classes/week_14_computer_vision/lecture_14_cv.ipynb) охватывает классификацию, сегментацию, детекцию, OCR, трекинг, верификацию лиц, оценку позы и движения, генеративные модели и работу с текстом.
 
 ## Дополнительная серия
 
